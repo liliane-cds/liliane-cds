@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou a Liliane 👋</h1>
 
-<!--
-**liliane-cds/liliane-cds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6E56CF&center=true&vCenter=true&width=500&lines=Iniciando+carreira+em+desenvolvimento;Java+%7C+JavaScript+%7C+TypeScript;React+%7C+React+Native;Explorando+IA+aplicada" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  Em formação pela <b>Serratec</b>, construindo minha base em desenvolvimento full-stack.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,ts,react,nodejs,mysql&theme=light" />
+</p>
+
+<br>
+
+<h3 align="left">📫 Vamos nos conectar</h3>
+<p align="left">
+  <a href="linkedin.com/in/liliane-costa-silva" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
